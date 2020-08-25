@@ -13,12 +13,12 @@ You can get some errors about python virtual environments. There is many solutio
 
 ```[env:genericSTM32F103C8]
 platform = ststm32
-board = genericSTM32F1
+board = genericSTM32F103C8
 framework = cmsis
 debug_tool = stlink
 upload_port = stlink
 build_flags = 
-    -D STM32F103x8
+    -D STM32F1
     -std=c++17
     -O0
 build_unflags =
